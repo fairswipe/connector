@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use the data this connector returns, please cite the dataset."
+title: "FairSwipe Connector"
+type: software
+authors:
+  - name: "FairSwipe"
+    website: "https://fairswipe.co/about"
+url: "https://fairswipe.co/connector"
+repository-code: "https://github.com/fairswipe/connector"
+license: MIT
+version: "1.0.0"
+preferred-citation:
+  type: dataset
+  title: "U.S. Credit Card Surcharge Laws by State"
+  authors:
+    - name: "FairSwipe"
+  version: "6.16"
+  date-released: "2026-12-23"
+  doi: "10.5281/zenodo.25569428"
+  url: "https://fairswipe.co/data"
+  license: CC-BY-4.0
