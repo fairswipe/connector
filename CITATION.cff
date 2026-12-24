@@ -10,12 +10,12 @@ repository-code: "https://github.com/fairswipe/connector"
 license: MIT
 version: "1.0.0"
 preferred-citation:
-  type: dataset
+  type: data
   title: "U.S. Credit Card Surcharge Laws by State"
   authors:
     - name: "FairSwipe"
-  version: "6.16"
-  date-released: "2026-12-23"
-  doi: "10.5281/zenodo.25569428"
+  version: "6.17"
+  date-released: "2026-12-24"
+  doi: "10.5281/zenodo.25616145"
   url: "https://fairswipe.co/data"
   license: CC-BY-4.0
