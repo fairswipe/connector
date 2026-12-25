@@ -1,7 +1,6 @@
 {
   "name": "fairswipe-connector",
   "version": "1.0.0",
-  "private": true,
   "type": "module",
   "description": "Look up U.S. credit card surcharge and cash discount laws by state, with sources and dates.",
   "license": "MIT",
@@ -10,8 +9,35 @@
     "type": "git",
     "url": "git+https://github.com/fairswipe/connector.git"
   },
+  "bugs": {
+    "email": "info@fairswipe.co"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "credit-card-surcharge",
+    "surcharge-laws",
+    "cash-discount",
+    "payments",
+    "open-data"
+  ],
+  "mcpName": "co.fairswipe/connector",
   "bin": {
     "fairswipe-connector": "bin/fairswipe-connector.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "data",
+    "server.json",
+    "NOTICE.md",
+    "SECURITY.md",
+    "CHANGELOG.md",
+    "CITATION.cff"
+  ],
+  "publishConfig": {
+    "access": "public"
   },
   "engines": {
     "node": ">=20"

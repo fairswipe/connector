@@ -44,7 +44,19 @@ Every answer also carries the dataset's version, release date, DOI and license.
 
 ## Run It Yourself
 
-The hosted address above is the easy way. To run the same connector on your own computer (Node.js 20 or newer):
+The hosted address above is the easy way. To run the same connector on your own computer (Node.js 20 or newer), use the npm package:
+
+```bash
+npx -y fairswipe-connector
+```
+
+In an assistant that starts a local connector from a settings file, the entry is:
+
+```json
+{ "mcpServers": { "fairswipe": { "command": "npx", "args": ["-y", "fairswipe-connector"] } } }
+```
+
+Or from the source:
 
 ```bash
 git clone https://github.com/fairswipe/connector.git
