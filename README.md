@@ -50,6 +50,8 @@ The hosted address above is the easy way. To run the same connector on your own 
 npx -y fairswipe-connector
 ```
 
+The package carries the data, so its last version number rises with each data release and the command above always starts the newest one.
+
 In an assistant that starts a local connector from a settings file, the entry is:
 
 ```json

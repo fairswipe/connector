@@ -1,6 +1,6 @@
 {
   "name": "fairswipe-connector",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Look up U.S. credit card surcharge and cash discount laws by state, with sources and dates.",
   "license": "MIT",
@@ -23,6 +23,7 @@
     "open-data"
   ],
   "mcpName": "co.fairswipe/connector",
+  "dataVersion": "6.17",
   "bin": {
     "fairswipe-connector": "bin/fairswipe-connector.mjs"
   },
