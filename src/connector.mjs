@@ -102,7 +102,7 @@ export function connector(data) {
         doi_url: data.doi ? `https://doi.org/${data.doi}` : null, citation: data.citation, license_url: "https://creativecommons.org/licenses/by/4.0/",
         license_notice: data.notice, home: HOME, download: `${HOME}/credit-card-surcharge-laws-by-state.zip`, methodology: "https://fairswipe.co/methodology",
         changelog: "https://fairswipe.co/changelog", corrections: "info@fairswipe.co",
-        covers: { states_and_dc: data.states.length, card_networks: data.card_networks.length, notes: data.notes.length, sources: data.sources.length, dated_changes: data.changelog.length } };
+        covers: { states_and_dc: data.states.filter((s) => s.state_code !== "PR").length, territories: data.states.filter((s) => s.state_code === "PR").length, card_networks: data.card_networks.length, notes: data.notes.length, sources: data.sources.length, dated_changes: data.changelog.length } };
     },
   };
 }
