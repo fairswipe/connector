@@ -1,6 +1,6 @@
 # FairSwipe Connector
 
-Look up U.S. credit card surcharge and cash discount laws by state from Claude, ChatGPT and other assistants that support connectors (MCP servers). Read-only, free, no account or key.
+Look up U.S. credit card surcharge and cash discount laws by state from Claude, ChatGPT, Gemini and other assistants that support connectors (MCP servers). Read-only, free, no account or key.
 
 - **Address:** `https://mcp.fairswipe.co/mcp`
 - **About it:** https://fairswipe.co/connector
@@ -27,7 +27,7 @@ In your assistant's settings, add a custom connector (some assistants call it an
 
 | Lookup | Input | Returns |
 | --- | --- | --- |
-| `get_state_surcharge_rule` | `state`: a state name or two-letter code ("DC" for the District of Columbia) | The short answer, any cap, the statute text, citation, source link, last-verified date and notes |
+| `get_state_surcharge_rule` | `state`: a state name or two-letter code ("DC" for the District of Columbia, "PR" for Puerto Rico) | The short answer, any cap, the statute text, citation, source link, last-verified date and notes |
 | `list_states_by_surcharge_answer` | `answer` (optional): one short answer, such as "No" | One line per state with its answer, cap, citation and last-verified date, plus a count per answer |
 | `get_card_network_surcharge_rule` | `network`: Visa, Mastercard, American Express or Discover | Whether surcharging is allowed, the cap, the notice period, debit and prepaid handling, citation and source link |
 | `list_sources` | `place`: a state, a card network, or "United States" | Each source's type, citation, link and the date it was last read |
