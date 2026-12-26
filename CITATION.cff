@@ -14,8 +14,8 @@ preferred-citation:
   title: "U.S. Credit Card Surcharge Laws by State"
   authors:
     - name: "FairSwipe"
-  version: "6.17"
-  date-released: "2026-12-24"
-  doi: "10.5281/zenodo.25616145"
+  version: "6.18"
+  date-released: "2026-12-26"
+  doi: "10.5281/zenodo.25661181"
   url: "https://fairswipe.co/data"
   license: CC-BY-4.0
