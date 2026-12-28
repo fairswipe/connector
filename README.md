@@ -4,7 +4,7 @@ Look up U.S. credit card surcharge and cash discount laws by state from Claude, 
 
 - **Address:** `https://mcp.fairswipe.co/mcp`
 - **About it:** https://fairswipe.co/connector
-- **The data:** https://fairswipe.co/data/surcharge-laws (version 6.19, CC BY 4.0, DOI https://doi.org/10.5281/zenodo.25724339)
+- **The data:** https://fairswipe.co/data/surcharge-laws (CC BY 4.0, DOI https://doi.org/10.5281/zenodo.25569427, which always opens the newest version)
 
 Every answer carries its source link, the date it was last verified and a link to the page on fairswipe.co. The data is general information, not legal advice.
 
@@ -50,7 +50,9 @@ The hosted address above is the easy way. To run the same connector on your own 
 npx -y fairswipe-connector
 ```
 
-The package carries the data, so its last version number rises with each data release and the command above always starts the newest one.
+The package reads FairSwipe's newest data from https://fairswipe.co/connector/data/v1.json when it starts, and at most once an hour while it is in use. It sends nothing about you or your question. If it can't reach that address, it answers from the copy inside the package. Every answer says which version of the data it came from.
+
+To keep it off the network, set `FAIRSWIPE_OFFLINE=1`. It then answers only from the built-in copy.
 
 In an assistant that starts a local connector from a settings file, the entry is:
 
@@ -67,7 +69,7 @@ npm install
 node bin/fairswipe-connector.mjs
 ```
 
-It then talks over standard input and output, which is how assistants start a local connector. It answers from `data/connector.json` and makes no network calls.
+It then talks over standard input and output, which is how assistants start a local connector.
 
 ## Licenses
 
@@ -83,4 +85,6 @@ Email info@fairswipe.co. Fixes to the data are dated on the [changelog](https://
 
 ## Cite the Data
 
-FairSwipe. U.S. Credit Card Surcharge Laws by State, version 6.19 (2026-12-28). https://doi.org/10.5281/zenodo.25724339
+FairSwipe. U.S. Credit Card Surcharge Laws by State. https://doi.org/10.5281/zenodo.25569427
+
+That address opens the newest version. The `get_dataset_info` lookup gives the exact citation, with its version and date, for the data you used.

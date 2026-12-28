@@ -31,13 +31,20 @@ const INPUTS = {
 // Told to every assistant: these only read, never change anything, give the same answer each time and reach nothing outside this dataset.
 const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 
+// The hosted connector always answers from the data it was deployed with. The npm package gives it newer data while it runs (bin/ in the
+// public repository): beforeAnswer runs ahead of each lookup, and useData swaps in what it found.
+let answers = connector(data), ready = async () => {};
+export const DATA = data;
+export const useData = (next) => { answers = connector(next); };
+export const beforeAnswer = (fn) => { ready = fn; };
+
 export function build() {
-  const answers = connector(data);
   // The list of lookups never changes while a server is running, so the server does not promise change notices.
   const server = new McpServer(SERVER_INFO, { instructions: INSTRUCTIONS, capabilities: { tools: { listChanged: false } } });
   for (const t of TOOLS) {
     server.registerTool(t.name, { title: t.title, description: t.description, inputSchema: INPUTS[t.name], annotations: { title: t.title, ...READ_ONLY } }, async (args) => {
       try {
+        await ready();
         const result = answers[t.fn](args ?? {});
         return { content: [{ type: "text", text: JSON.stringify(result, null, 1) }], structuredContent: result };
       } catch (e) {
