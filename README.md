@@ -4,7 +4,7 @@ Look up U.S. credit card surcharge and cash discount laws by state from Claude, 
 
 - **Address:** `https://mcp.fairswipe.co/mcp`
 - **About it:** https://fairswipe.co/connector
-- **The data:** https://fairswipe.co/data (version 6.18, CC BY 4.0, DOI https://doi.org/10.5281/zenodo.25661181)
+- **The data:** https://fairswipe.co/data/surcharge-laws (version 6.19, CC BY 4.0, DOI https://doi.org/10.5281/zenodo.25724339)
 
 Every answer carries its source link, the date it was last verified and a link to the page on fairswipe.co. The data is general information, not legal advice.
 
@@ -79,8 +79,8 @@ Use of the hosted connector is covered by FairSwipe's [Privacy Policy](https://f
 
 ## Corrections
 
-Email info@fairswipe.co. Fixes to the data are dated on the [changelog](https://fairswipe.co/changelog).
+Email info@fairswipe.co. Fixes to the data are dated on the [changelog](https://fairswipe.co/data/surcharge-laws/changelog).
 
 ## Cite the Data
 
-FairSwipe. U.S. Credit Card Surcharge Laws by State, version 6.18 (2026-12-26). https://doi.org/10.5281/zenodo.25661181
+FairSwipe. U.S. Credit Card Surcharge Laws by State, version 6.19 (2026-12-28). https://doi.org/10.5281/zenodo.25724339

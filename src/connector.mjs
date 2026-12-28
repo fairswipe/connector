@@ -7,7 +7,7 @@
 // Called by: lib/connector-server.mjs (the MCP server), app/connector/page.tsx (the list of questions), tests/pipeline/fairswipe-connector.test.mjs.
 
 const NOT_ADVICE = "This data is general information, not legal advice.";
-const HOME = "https://fairswipe.co/data";
+const HOME = "https://fairswipe.co/data/surcharge-laws";
 const NETWORK_NAMES = { VISA: ["visa"], MC: ["mastercard", "master card", "mc"], AMEX: ["american express", "amex", "americanexpress"], DISC: ["discover", "disc"] };
 
 const NATIONWIDE = new Set(["united states", "us", "usa", "federal", "nationwide", "all", "all states"]);
@@ -94,14 +94,14 @@ export function connector(data) {
       const rows = data.changelog.filter((c) => (!since || c.change_date >= since) && (!code || c.place_code === code))
         .sort((a, b) => b.change_date.localeCompare(a.change_date))
         .map((c) => ({ ...c, source: sourceById.get(c.source_id) ?? null }));
-      return { ...meta, since: since ?? null, place: place ? findPlace(place).name : null, changes: rows, all_changes_url: "https://fairswipe.co/changelog" };
+      return { ...meta, since: since ?? null, place: place ? findPlace(place).name : null, changes: rows, all_changes_url: `${HOME}/changelog` };
     },
     /** What the dataset is: version, dates, license, how to cite it and where to download it. */
     getDatasetInfo() {
       return { ...meta, publisher: "FairSwipe (FairSwipe.co)", newest_row_verified: data.newest_row_verified, doi: data.doi || null,
         doi_url: data.doi ? `https://doi.org/${data.doi}` : null, citation: data.citation, license_url: "https://creativecommons.org/licenses/by/4.0/",
-        license_notice: data.notice, home: HOME, download: `${HOME}/credit-card-surcharge-laws-by-state.zip`, methodology: "https://fairswipe.co/methodology",
-        changelog: "https://fairswipe.co/changelog", corrections: "info@fairswipe.co",
+        license_notice: data.notice, home: HOME, download: `${HOME}/credit-card-surcharge-laws-by-state.zip`, methodology: `${HOME}/methodology`,
+        changelog: `${HOME}/changelog`, corrections: "info@fairswipe.co",
         covers: { states_and_dc: data.states.filter((s) => s.state_code !== "PR").length, territories: data.states.filter((s) => s.state_code === "PR").length, card_networks: data.card_networks.length, notes: data.notes.length, sources: data.sources.length, dated_changes: data.changelog.length } };
     },
   };

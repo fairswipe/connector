@@ -1,12 +1,12 @@
 {
  "title": "U.S. Credit Card Surcharge Laws by State",
- "version": "6.18",
- "released": "2026-12-26",
+ "version": "6.19",
+ "released": "2026-12-28",
  "newest_row_verified": "2026-12-26",
- "doi": "10.5281/zenodo.25661181",
+ "doi": "10.5281/zenodo.25724339",
  "license": "CC-BY-4.0",
  "notice": "FairSwipe.co's data and its own writing in these files are licensed under CC BY 4.0. The statute_excerpt column quotes state statutes and regulations word for word. That text is government text, not FairSwipe.co's writing, and FairSwipe.co claims no copyright in it. Quotes from card network rules and processor documents are not included in these files. They appear only on fairswipe.co, with FairSwipe.co's commentary. This data is general information, not legal advice. Visa, Mastercard, American Express and Discover are trademarks of their owners; FairSwipe is not affiliated with any of them.",
- "citation": "FairSwipe. U.S. Credit Card Surcharge Laws by State, version 6.18 (2026-12-26). https://fairswipe.co/data",
+ "citation": "FairSwipe. U.S. Credit Card Surcharge Laws by State, version 6.19 (2026-12-28). https://fairswipe.co/data/surcharge-laws",
  "states": [
   {
    "state_code": "AL",
@@ -1710,10 +1710,10 @@
    "place_name": "Illinois",
    "note_type": "Pending change",
    "title": "Prices must include mandatory fees from July 1, 2027",
-   "summary": "From July 1, 2027, Illinois will require an advertised, displayed or offered price to include all mandatory fees or surcharges. The act does not mention card surcharges, so whether a card fee that a customer can avoid counts is not spelled out. A discount from the displayed price stays allowed.",
+   "summary": "From July 1, 2027, Illinois will require an advertised, displayed or offered price to include all mandatory fees or surcharges. The state's page for Public Act 104-0472 shows January 1, 2027, but another act (Public Act 104-0466, section 65-5) sets the start at July 1, 2027. The price display law does not mention card surcharges, so whether a card fee that a customer can avoid counts is not spelled out. A discount from the displayed price stays allowed.",
    "source_id": "SRC-IL-02",
    "effective_date": "2027-07-01",
-   "last_verified_date": "2026-12-26",
+   "last_verified_date": "2026-12-28",
    "canonical_url": "https://fairswipe.co/state/illinois"
   },
   {
@@ -2552,7 +2552,7 @@
    "citation": "Ill. Pub. Act 104-0472 (2026), adding 815 Ill. Comp. Stat. 505/2MMMM",
    "plain_citation": "Illinois Public Act 104-0472, hidden and misleading fees",
    "url": "https://www.ilga.gov/legislation/PublicActs/View/104-0472",
-   "last_checked_date": "2026-12-26"
+   "last_checked_date": "2026-12-28"
   },
   {
    "source_id": "SRC-IL-03",
@@ -2560,7 +2560,7 @@
    "citation": "Ill. Pub. Act 104-0466, § 65-5 (2026)",
    "plain_citation": "Illinois Public Act 104-0466, section 65-5 (effective date of Public Act 104-0472)",
    "url": "https://www.ilga.gov/documents/legislation/PublicActs/104/104-0466.htm",
-   "last_checked_date": "2026-12-26"
+   "last_checked_date": "2026-12-28"
   },
   {
    "source_id": "SRC-CO-04",
@@ -2572,6 +2572,17 @@
   }
  ],
  "changelog": [
+  {
+   "change_id": "CHG-IL-2026-12-28",
+   "change_date": "2026-12-28",
+   "place_code": "IL",
+   "place_name": "Illinois",
+   "change_type": "Verification_Update",
+   "headline": "Illinois note explains why two start dates appear for its price display law",
+   "summary": "The state's page for Public Act 104-0472 shows January 1, 2027. Another act, Public Act 104-0466, sets the start at July 1, 2027. The note now says so. The date in this data and the answer did not change.",
+   "source_id": "SRC-IL-03",
+   "canonical_url": "https://fairswipe.co/state/illinois"
+  },
   {
    "change_id": "CHG-AMEX-2026-12-26",
    "change_date": "2026-12-26",

@@ -1,6 +1,6 @@
 # Changelog
 
-Changes to the connector itself (its lookups and its listing). Changes to the data are dated at https://fairswipe.co/changelog.
+Changes to the connector itself (its lookups and its listing). Changes to the data are dated at https://fairswipe.co/data/surcharge-laws/changelog.
 
 ## 1.0.0 (December 2026)
 
