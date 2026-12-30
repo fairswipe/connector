@@ -1,12 +1,12 @@
 {
  "title": "U.S. Credit Card Surcharge Laws by State",
- "version": "6.19",
- "released": "2026-12-28",
- "newest_row_verified": "2026-12-26",
- "doi": "10.5281/zenodo.25724339",
+ "version": "6.20",
+ "released": "2026-12-30",
+ "newest_row_verified": "2026-12-30",
+ "doi": "10.5281/zenodo.25807659",
  "license": "CC-BY-4.0",
  "notice": "FairSwipe.co's data and its own writing in these files are licensed under CC BY 4.0. The statute_excerpt column quotes state statutes and regulations word for word. That text is government text, not FairSwipe.co's writing, and FairSwipe.co claims no copyright in it. Quotes from card network rules and processor documents are not included in these files. They appear only on fairswipe.co, with FairSwipe.co's commentary. This data is general information, not legal advice. Visa, Mastercard, American Express and Discover are trademarks of their owners; FairSwipe is not affiliated with any of them.",
- "citation": "FairSwipe. U.S. Credit Card Surcharge Laws by State, version 6.19 (2026-12-28). https://fairswipe.co/data/surcharge-laws",
+ "citation": "FairSwipe. U.S. Credit Card Surcharge Laws by State, version 6.20 (2026-12-30). https://fairswipe.co/data/surcharge-laws",
  "states": [
   {
    "state_code": "AL",
@@ -439,10 +439,10 @@
    "summary": "FairSwipe found no Louisiana statute that caps credit card surcharges, so card network rules govern them. Act 751 of 2026, effective August 1, 2026, bars a retail business from imposing a surcharge on a cardholder who pays with a debit card instead of cash, check, credit card or similar means. A cardholder must give written notice and 30 days to cure before suing, and the Attorney General may also enforce the law.",
    "caveat": null,
    "statute_excerpt": "B. In a sale of goods or services, a retail business shall not impose a surcharge on a cardholder who uses a debit card instead of cash, check, credit card, or any other similar means of payment.",
-   "primary_citation": "La. Rev. Stat. § 51:3081 (2026 La. Acts No. 751)",
-   "primary_source_url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1480476",
+   "primary_citation": "La. Rev. Stat. § 51:3091 (2026 La. Acts No. 751)",
+   "primary_source_url": "https://legis.la.gov/legis/Law.aspx?d=322045",
    "effective_date": "2026-08-01",
-   "last_verified_date": "2026-12-19",
+   "last_verified_date": "2026-12-30",
    "canonical_url": "https://fairswipe.co/state/louisiana"
   },
   {
@@ -1201,7 +1201,7 @@
    "primary_citation": "Wyo. Stat. Ann. § 40-14-209",
    "primary_source_url": "https://wyoleg.gov/statutes/compress/title40.pdf",
    "effective_date": null,
-   "last_verified_date": "2026-12-19",
+   "last_verified_date": "2026-12-30",
    "canonical_url": "https://fairswipe.co/state/wyoming"
   }
  ],
@@ -2133,10 +2133,10 @@
   {
    "source_id": "SRC-LA-01",
    "source_type": "Statute",
-   "citation": "La. Rev. Stat. § 51:3081 (2026 La. Acts No. 751)",
-   "plain_citation": "Louisiana Act 751 of 2026 (SB 254), enacting R.S. 51:3081 and 3082",
-   "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1480476",
-   "last_checked_date": "2026-12-19"
+   "citation": "La. Rev. Stat. § 51:3091 (2026 La. Acts No. 751)",
+   "plain_citation": "Louisiana R.S. 51:3091 and 3092, enacted by Act 751 of 2026 (SB 254), which numbered them 51:3081 and 3082",
+   "url": "https://legis.la.gov/legis/Law.aspx?d=322045",
+   "last_checked_date": "2026-12-30"
   },
   {
    "source_id": "SRC-LA-02",
@@ -2304,7 +2304,7 @@
    "citation": "Wyo. Stat. Ann. § 40-14-209",
    "plain_citation": "Wyoming Statutes 40-14-209, Definition of credit service charge (Title 40 PDF)",
    "url": "https://wyoleg.gov/statutes/compress/title40.pdf",
-   "last_checked_date": "2026-12-19"
+   "last_checked_date": "2026-12-30"
   },
   {
    "source_id": "SRC-MN-02",
@@ -2572,6 +2572,17 @@
   }
  ],
  "changelog": [
+  {
+   "change_id": "CHG-LA-2026-12-30",
+   "change_date": "2026-12-30",
+   "place_code": "LA",
+   "place_name": "Louisiana",
+   "change_type": "Verification_Update",
+   "headline": "Louisiana citation now uses the section number in the state's code",
+   "summary": "Act 751 of 2026 numbered its debit card surcharge rule R.S. 51:3081 and 3082. Louisiana's code files the same text at R.S. 51:3091 and 3092, and the citation and the source link now point there. The answer did not change.",
+   "source_id": "SRC-LA-01",
+   "canonical_url": "https://fairswipe.co/state/louisiana"
+  },
   {
    "change_id": "CHG-IL-2026-12-28",
    "change_date": "2026-12-28",

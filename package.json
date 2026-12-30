@@ -23,7 +23,7 @@
     "open-data"
   ],
   "mcpName": "co.fairswipe/connector",
-  "dataVersion": "6.19",
+  "dataVersion": "6.20",
   "bin": {
     "fairswipe-connector": "bin/fairswipe-connector.mjs"
   },

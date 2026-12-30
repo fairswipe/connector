@@ -12,6 +12,8 @@ Every answer carries its source link, the date it was last verified and a link t
 
 In your assistant's settings, add a custom connector (some assistants call it an MCP server) and paste the address above. It needs no sign-in.
 
+In Kiro, [add it in one click](https://kiro.dev/launch/mcp/add?name=fairswipe&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.fairswipe.co%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D).
+
 ## What It Can Look Up
 
 | Lookup | Answers | Try asking |
@@ -78,6 +80,10 @@ The connector's code is released under the MIT License. The data it returns is l
 ## Privacy and Terms
 
 Use of the hosted connector is covered by FairSwipe's [Privacy Policy](https://fairswipe.co/privacy) and [Terms of Use](https://fairswipe.co/terms).
+
+## Support
+
+Questions or problems with the connector: email info@fairswipe.co.
 
 ## Corrections
 
